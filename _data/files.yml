@@ -18,7 +18,7 @@ chapitres_hk:
       - name : Opérations sur les limites
         path : 'poster_operations_limites'
 
-  - title : Limites de fonctions, continuité
+  - title : Fonctions réelles de la variable réelle
     annexes :
       - name : Limites
         path : 'poster_limites'
